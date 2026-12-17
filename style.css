@@ -33,9 +33,9 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
 .eyebrow { color: var(--accent); display: flex; align-items: center; gap: 10px; }
 .status-dot { width: 7px; height: 7px; background: var(--accent); border-radius: 50%; }
 h1, h2, h3, p { margin-top: 0; }
-h1 { margin: 28px 0 24px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(48px, 6vw, 88px); font-weight: 400; line-height: 1.04; letter-spacing: -.055em; }
+h1 { margin: 28px 0 24px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(38px, 4.7vw, 66px); font-weight: 400; line-height: 1.08; letter-spacing: -.045em; }
 h1 em { color: var(--accent); font-weight: 400; }
-.intro-description { max-width: 430px; color: var(--muted); line-height: 1.75; font-size: 15px; }
+.intro-description { max-width: 620px; color: var(--muted); line-height: 1.75; font-size: 15px; }
 .intro-link { display: inline-flex; gap: 34px; align-items: center; margin-top: 18px; padding-bottom: 10px; border-bottom: 1px solid var(--accent); text-decoration: none; font-size: 12px; font-weight: 700; }
 .intro-link span { color: var(--accent); font-size: 16px; }
 .intro-art { position: relative; width: min(100%, 400px); aspect-ratio: 1; justify-self: center; }
@@ -47,6 +47,12 @@ h1 em { color: var(--accent); font-weight: 400; }
 .art-label { position: absolute; right: 0; bottom: 1%; color: #a6b0a1; line-height: 1.6; }
 .art-label b { color: var(--accent); }
 
+.experience { padding: 20px 0 60px; }
+.experience-list { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.experience-list li { padding: 22px; background: var(--surface); border: 1px solid #303d35; }
+.experience-list strong, .experience-list span { display: block; }
+.experience-list strong { margin-bottom: 10px; color: var(--accent); font-size: 13px; }
+.experience-list span { color: #bcc7b8; font-size: 13px; line-height: 1.65; }
 .projects { padding: 40px 0 100px; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 34px; }
 .heading-line { width: 35px; height: 1px; background: #6d8068; }
@@ -63,11 +69,9 @@ h2 span { color: var(--accent); }
 .card-tag { display: inline-block; margin-bottom: 13px; color: var(--accent); font-size: 9px; }
 h3 { margin-bottom: 9px; font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 24px; line-height: 1.1; letter-spacing: -.025em; }
 .card-content p { margin-bottom: 0; color: #bcc7b8; font-size: 12px; line-height: 1.55; }
-.card-feature { background: #c7ee9b; color: #19241b; border-color: #c7ee9b; }
-.card-feature:hover { background: #d7f6b6; border-color: #d7f6b6; }
-.card-feature .card-number, .card-feature .card-tag, .card-feature .card-content p, .card-feature .card-arrow { color: #314a30; }
-.card-feature .card-arrow { border-color: #819e74; }
-.feature-art { position: absolute; right: -15px; bottom: -55px; color: #a8d283; font-size: 170px; line-height: 1; }
+.writing { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); }
+.writing a { font-family: Georgia, "Times New Roman", serif; font-size: 20px; text-decoration-color: #6d8068; text-underline-offset: 5px; }
+.writing a:hover, .writing a span { color: var(--accent); }
 .site-footer { display: flex; justify-content: space-between; gap: 20px; padding: 26px 0 35px; border-top: 1px solid var(--line); color: var(--muted); font-size: 11px; }
 .site-footer p { margin: 0; }
 .site-footer p span { color: var(--accent); }
@@ -76,6 +80,7 @@ h3 { margin-bottom: 9px; font-family: Georgia, "Times New Roman", serif; font-we
 @media (max-width: 900px) {
   .page { width: min(100% - 48px, 1360px); }
   .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .experience-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .intro { min-height: 0; }
 }
 @media (max-width: 600px) {
@@ -87,6 +92,7 @@ h3 { margin-bottom: 9px; font-family: Georgia, "Times New Roman", serif; font-we
   .section-heading { align-items: start; flex-direction: column; }
   .projects { padding: 30px 0 65px; }
   .project-grid { grid-template-columns: 1fr; }
+  .experience-list { grid-template-columns: 1fr; }
   .project-card { min-height: 200px; }
 }
 @media (prefers-reduced-motion: reduce) {
